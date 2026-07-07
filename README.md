@@ -26,6 +26,37 @@ Taxi ride duration in a bustling metropolis like New York City is influenced by 
 
 ---
 
+## Quick Start: How to View & Run Locally
+
+### 1. Clone the Repository
+Open your terminal and clone this repository to your local machine:
+```bash
+git clone https://github.com/Jignesh-Sabharwal/ML.git
+cd ML
+```
+
+### 2. Install Required Dependencies
+Ensure you have Python 3.8+ installed, then install the required data science libraries:
+```bash
+pip install numpy pandas matplotlib seaborn scikit-learn xgboost jupyter
+```
+
+### 3. Download the Kaggle Dataset
+Because the dataset files are large (~260 MB total), they are excluded from Git tracking via `.gitignore`. To execute the code:
+1. Visit the [NYC Taxi Trip Duration Data Page](https://www.kaggle.com/competitions/nyc-taxi-trip-duration/data).
+2. Download **`train.zip`** and **`test.zip`**.
+3. Unzip them and place **`train.csv`** and **`test.csv`** directly into the root project directory.
+
+### 4. Launch & View the Notebook
+Start the Jupyter Notebook server from your terminal inside the project directory:
+```bash
+jupyter notebook
+```
+* In your browser, click on **`model.ipynb`** to view the interactive notebook.
+* You can inspect the documented exploratory data analysis and visual plots, or select **Kernel > Restart & Run All** to execute the end-to-end XGBoost regression pipeline and generate **`submission.csv`**!
+
+---
+
 ## Dataset & Features
 
 Each row in the dataset represents a single taxi trip in New York City:
@@ -107,28 +138,7 @@ Created rich domain-specific features from raw timestamps and coordinates:
 ### Feature Importance Insights
 Tree-based feature importance analysis revealed that **geographical distance (Manhattan/Haversine distance)** and **temporal indicators (pickup hour / day of week)** are the most dominant predictors of NYC taxi trip durations.
 
----
 
-## Getting Started
-
-### Prerequisites
-Ensure you have Python 3.8+ installed along with the following required libraries:
-
-```bash
-pip install numpy pandas matplotlib seaborn scikit-learn xgboost jupyter
-```
-
-### Running the Project
-1. **Clone or Download** this repository to your local machine.
-2. Ensure `train.csv` and `test.csv` are placed in the root project directory.
-3. Launch Jupyter Notebook:
-   ```bash
-   jupyter notebook
-   ```
-4. Open **`model.ipynb`** and run all cells sequentially to:
-   * Perform data cleaning and feature extraction.
-   * Train and cross-validate the XGBoost model.
-   * Generate test set predictions and output **`submission.csv`**.
 
 ---
 
