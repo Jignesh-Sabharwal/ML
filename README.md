@@ -102,7 +102,7 @@ $$\text{RMSLE} = \sqrt{\frac{1}{n} \sum_{i=1}^{n} \left( \log(1 + \hat{y}_i) - \
   * Filtered out impossible trips lasting under `1 minute` (60 seconds).
   * Enforced geographical bounding boxes around New York City to remove GPS recording errors and extreme anomalies.
 * **Stage 2 (Statistical Outlier Removal):**
-  * Applied Interquartile Range (**IQR**) filtering on $\log(1 + \text{trip\_duration})$ to systematically prune statistical outliers without distorting underlying traffic patterns.
+  * Applied Interquartile Range (**IQR**) filtering on `log(1 + trip_duration)` to systematically prune statistical outliers without distorting underlying traffic patterns.
 
 ### 3. Feature Engineering
 Created rich domain-specific features from raw timestamps and coordinates:
